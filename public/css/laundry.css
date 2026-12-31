@@ -1,0 +1,224 @@
+/* ==========================================================
+   Tema "Laundry Teal" untuk Bootstrap 5
+   Warna utama biru tosca (teal) + font Plus Jakarta Sans
+   ========================================================== */
+
+:root {
+    --laundry-teal: #0d9488;
+    --laundry-teal-dark: #0f766e;
+    --laundry-teal-light: #ccfbf1;
+    --laundry-bg: #f0fdfa;
+
+    /* Timpa warna "primary" bawaan Bootstrap menjadi teal */
+    --bs-primary: #0d9488;
+    --bs-primary-rgb: 13, 148, 136;
+    --bs-link-color: #0d9488;
+    --bs-link-color-rgb: 13, 148, 136;
+    --bs-link-hover-color: #0f766e;
+    --bs-link-hover-color-rgb: 15, 118, 110;
+    --bs-body-font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --bs-body-bg: #f0fdfa;
+}
+
+body {
+    font-family: var(--bs-body-font-family);
+    background-color: var(--laundry-bg);
+    color: #1f2937;
+}
+
+/* ---------- Tombol ---------- */
+.btn-primary {
+    --bs-btn-bg: var(--laundry-teal);
+    --bs-btn-border-color: var(--laundry-teal);
+    --bs-btn-hover-bg: var(--laundry-teal-dark);
+    --bs-btn-hover-border-color: var(--laundry-teal-dark);
+    --bs-btn-active-bg: var(--laundry-teal-dark);
+    --bs-btn-active-border-color: var(--laundry-teal-dark);
+    --bs-btn-disabled-bg: var(--laundry-teal);
+    --bs-btn-disabled-border-color: var(--laundry-teal);
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--laundry-teal);
+    --bs-btn-border-color: var(--laundry-teal);
+    --bs-btn-hover-bg: var(--laundry-teal);
+    --bs-btn-hover-border-color: var(--laundry-teal);
+    --bs-btn-active-bg: var(--laundry-teal-dark);
+    --bs-btn-active-border-color: var(--laundry-teal-dark);
+}
+
+.btn {
+    border-radius: .6rem;
+    font-weight: 600;
+}
+
+/* ---------- Form ---------- */
+.form-control:focus,
+.form-select:focus {
+    border-color: #5eead4;
+    box-shadow: 0 0 0 .25rem rgba(13, 148, 136, .2);
+}
+
+.form-control,
+.form-select {
+    border-radius: .6rem;
+}
+
+.form-label {
+    font-weight: 600;
+    font-size: .9rem;
+}
+
+/* ---------- Navbar ---------- */
+.navbar-laundry {
+    background: linear-gradient(90deg, var(--laundry-teal-dark), var(--laundry-teal));
+    box-shadow: 0 2px 12px rgba(15, 118, 110, .25);
+}
+
+.navbar-laundry .navbar-brand {
+    font-weight: 800;
+    letter-spacing: -.3px;
+}
+
+.navbar-laundry .nav-link {
+    color: rgba(255, 255, 255, .85);
+    font-weight: 500;
+    border-radius: .5rem;
+    padding: .45rem .9rem !important;
+}
+
+.navbar-laundry .nav-link:hover,
+.navbar-laundry .nav-link.active {
+    color: #fff;
+    background-color: rgba(255, 255, 255, .15);
+}
+
+/* ---------- Card ---------- */
+.card {
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 4px 18px rgba(15, 118, 110, .07);
+}
+
+.card-header {
+    background-color: #fff;
+    border-bottom: 1px solid #e6f4f1;
+    font-weight: 700;
+    border-radius: 1rem 1rem 0 0 !important;
+    padding: 1rem 1.25rem;
+}
+
+/* Card ringkasan di dashboard */
+.stat-card .stat-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+}
+
+.stat-card .stat-value {
+    font-size: 1.75rem;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.bg-teal-soft {
+    background-color: var(--laundry-teal-light);
+    color: var(--laundry-teal-dark);
+}
+
+.bg-warning-soft {
+    background-color: #fef3c7;
+    color: #b45309;
+}
+
+.bg-success-soft {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+/* ---------- Tabel ---------- */
+.table > thead th {
+    background-color: #f0fdfa;
+    color: var(--laundry-teal-dark);
+    font-weight: 700;
+    font-size: .8rem;
+    text-transform: uppercase;
+    letter-spacing: .4px;
+    white-space: nowrap;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+.badge {
+    font-weight: 600;
+    padding: .45em .75em;
+}
+
+/* ---------- Judul halaman ---------- */
+.page-title {
+    font-weight: 800;
+    letter-spacing: -.5px;
+    margin-bottom: 0;
+}
+
+/* ---------- Halaman login / register ---------- */
+.auth-wrapper {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f766e 0%, #14b8a6 60%, #5eead4 100%);
+}
+
+.auth-logo {
+    width: 64px;
+    height: 64px;
+    border-radius: 1.2rem;
+    background-color: #fff;
+    color: var(--laundry-teal);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, .15);
+}
+
+/* ---------- Nota / Struk ---------- */
+.receipt {
+    max-width: 420px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 1rem;
+    padding: 1.75rem;
+    box-shadow: 0 4px 18px rgba(15, 118, 110, .1);
+    font-size: .92rem;
+}
+
+.receipt .dashed {
+    border-top: 2px dashed #cbd5e1;
+    margin: 1rem 0;
+}
+
+.receipt table td {
+    padding: .2rem 0;
+    vertical-align: top;
+}
+
+/* Saat dicetak: sembunyikan navbar/tombol, tampilkan nota polos */
+@media print {
+    body {
+        background: #fff !important;
+    }
+
+    .receipt,
+    .card {
+        box-shadow: none !important;
+    }
+
+    main {
+        padding: 0 !important;
+    }
+}
